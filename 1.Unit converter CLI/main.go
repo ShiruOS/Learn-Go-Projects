@@ -42,7 +42,7 @@ func main() {
 		fmt.Printf("Error:%v \n", err)
 		return
 	}
-	fmt.Printf("%vx10^%v%v", v, e, du)
+	fmt.Printf("%vx10^%v%v\n", v, e, du)
 }
 
 func PrintOptions(arr []string) {
